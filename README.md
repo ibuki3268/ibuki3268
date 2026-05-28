@@ -1,9 +1,5 @@
 ### My GitHub Statistics
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=ibuki3268&show_icons=true&theme=tokyonight)](https://github.com/anuraghasra/github-readme-stats)
-
 ### My Programming Languages
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ibuki3268&layout=compact&theme=tokyonight)](https://github.com/anuraghasra/github-readme-stats)
-
 <!--
 **ibuki3268/ibuki3268** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
