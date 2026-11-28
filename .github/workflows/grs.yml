@@ -20,30 +20,15 @@ jobs:
           card: stats
           options: username=${{ github.repository_owner }}&show_icons=true&theme=radical&locale=ja
           path: profile/stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.STATS_TOKEN }}
 
       - name: Top languages card
         uses: readme-tools/github-readme-stats-action@v1
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&theme=radical&locale=ja
+          options: username=${{ github.repository_owner }}&layout=compact&theme=radical&custom_title=使用言語
           path: profile/top-langs.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Prepare folder
-        run: mkdir -p profile
-
-      - name: Trophy card
-        continue-on-error: true
-        uses: Erik-Donath/github-profile-trophy@eb0893b31de06841663555d10aa43eb7cf27952f
-        with:
-          username: ${{ github.repository_owner }}
-          file: profile/trophy.svg
-          theme: radical
-          max-cols: "7"
-          margin-width: "15"
-          no-frame: "true"
-          token: ${{ secrets.TROPHY_TOKEN }}
+          token: ${{ secrets.STATS_TOKEN }}
 
       - name: Commit cards
         run: |
