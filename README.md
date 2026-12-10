@@ -16,6 +16,8 @@
     <img src="https://github-profile-trophy.vercel.app/?username=ibuki3268&theme=radical&margin-w=15&no-frame=true&column=7" alt="GitHub Trophy" />
   </a>
 </p>
+
+![T-Rex runner](https://raw.githubusercontent.com/ibuki3268/ibuki3268/main/trex-qiita.svg)
 <!--
 **ibuki3268/ibuki3268** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
